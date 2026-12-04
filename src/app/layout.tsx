@@ -6,13 +6,33 @@ import { GoogleAnalytics } from "@next/third-parties/google";
 import KaKaoAdFit from "@organisms/KaKaoAdFit";
 import KaKaoScript from "@organisms/KaKaoScript";
 
+const SITE_URL = "https://speed-game-test.netlify.app";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "스피드 게임",
   description: "스피드 게임을 플레이 하기 위한 사이트입니다.",
   openGraph: {
     title: "스피드 게임",
     description: "스피드 게임을 플레이 하기 위한 사이트입니다.",
-    url: "https://speed-game-test.netlify.app/",
+    url: SITE_URL,
+    siteName: "스피드 게임",
+    type: "website",
+    locale: "ko_KR",
+    images: [
+      {
+        url: "/og-number-touch.jpg",
+        width: 800,
+        height: 800,
+        alt: "스피드 게임",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "스피드 게임",
+    description: "스피드 게임을 플레이 하기 위한 사이트입니다.",
+    images: ["/og-number-touch.jpg"],
   },
   verification: {
     google: "0zb3O-_c81yqRYVLi9vm0yDq3rqW7iQcVnrCGdynCnI",
@@ -30,13 +50,13 @@ export default function RootLayout({
   return (
     <html lang="ko">
       <body className="bg-black text-white flex flex-col min-h-screen">
+        <KaKaoScript />
         <Navbar />
         <main className="flex-grow">{children}</main>
         <KaKaoAdFit />
         <Footer />
+        <GoogleAnalytics gaId="G-QYNCFZY3CS" />
       </body>
-      <KaKaoScript />
-      <GoogleAnalytics gaId="G-QYNCFZY3CS" />
     </html>
   );
 }

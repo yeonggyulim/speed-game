@@ -8,7 +8,7 @@ import Heading from "@atoms/Heading";
 import Link from "@atoms/Link";
 import Text from "@atoms/Text";
 import ResultStat from "@molecules/ResultStat";
-import { shareResult } from "../../lib/share";
+import { shareOutcomeMessage, shareResult } from "../../lib/share";
 import {
   formatSeconds,
   getGrade,
@@ -48,17 +48,14 @@ export default function NumberTouchResultContent() {
   const recentRecords = records.slice(0, 5);
 
   const handleShare = async () => {
+    setShareMessage("");
     const outcome = await shareResult({
       title: "1 to 25 스피드 터치",
       text: `1부터 25까지 ${formatSeconds(totalMs)}초! ${grade.grade}등급이에요. 너도 해봐요.`,
       url: window.location.href,
+      imageUrl: "/og-number-touch.jpg",
     });
-
-    if (outcome === "kakao") setShareMessage("카카오톡 공유 창을 열었어요.");
-    else if (outcome === "share") setShareMessage("공유 창을 열었어요.");
-    else if (outcome === "copied") setShareMessage("결과 링크를 복사했어요. 붙여넣기로 공유해 보세요.");
-    else if (outcome === "cancelled") setShareMessage("공유를 취소했어요.");
-    else setShareMessage("공유를 열지 못했어요. 주소창의 링크를 복사해 주세요.");
+    setShareMessage(shareOutcomeMessage(outcome));
   };
 
   return (

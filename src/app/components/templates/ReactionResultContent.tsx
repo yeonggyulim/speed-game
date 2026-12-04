@@ -5,11 +5,13 @@ import Heading from "@atoms/Heading";
 import Text from "@atoms/Text";
 import Button from "@atoms/Button";
 import { useRouter, useSearchParams } from 'next/navigation';
+import { shareOutcomeMessage, shareResult } from "../../lib/share";
 
 export default function ReactionResultContent() {
     const router = useRouter();
     const searchParams = useSearchParams();
     const [results, setResults] = useState<number[]>([]);
+    const [shareMessage, setShareMessage] = useState("");
 
     useEffect(() => {
         const savedResults = localStorage.getItem('reactionResults');
@@ -25,11 +27,15 @@ export default function ReactionResultContent() {
             : 0
     );
 
-    const handleShareKaKao = () => {
-        const { Kakao, location } = window;
-        Kakao.Share.sendScrap({
-            requestUrl: location.href,
+    const handleShare = async () => {
+        setShareMessage("");
+        const outcome = await shareResult({
+            title: "반응 속도 테스트",
+            text: `반응 속도 평균 ${average}ms! 너도 해봐요.`,
+            url: window.location.href,
+            imageUrl: "/og-reaction.jpg",
         });
+        setShareMessage(shareOutcomeMessage(outcome));
     };
 
     return (
@@ -59,12 +65,15 @@ export default function ReactionResultContent() {
                             다시 시도하기
                         </Button>
                         <Button
-                            onClick={handleShareKaKao}
+                            onClick={handleShare}
                             className="bg-yellow-500 text-white px-6 py-2 rounded"
                         >
-                            카카오톡 공유하기
+                            공유하기
                         </Button>
                     </div>
+                    {shareMessage && (
+                        <Text className="mt-3 text-sm text-gray-500">{shareMessage}</Text>
+                    )}
                 </div>
             </div>
         </div>
