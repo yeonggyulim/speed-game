@@ -23,6 +23,113 @@ const MainContent: React.FC = () => {
         <Text className="mb-10">핫한 스피드 게임을 만나보세요.</Text>
         <GameList />
       </section>
+
+      <section className="bg-black pb-16 text-center">
+        <div className="mx-auto max-w-2xl px-4 text-left">
+          <Heading level={2} className="text-2xl font-bold mb-4 text-center">
+            스피드 게임 소개
+          </Heading>
+          <Text className="text-sm leading-6 text-gray-300">
+            스피드 게임은 회원가입이나 앱 설치 없이 브라우저에서 바로 즐기는 무료 미니게임
+            모음입니다. 반응 속도, 순간 판단력, 시간 감각을 각각 다른 방식으로 측정하며, 모든
+            게임은 한 판에 10~40초면 끝나 이동 중이나 잠깐 쉬는 시간에도 부담 없이 도전할 수
+            있습니다. 점수는 서버가 아닌 내 브라우저에만 저장되므로 개인정보 걱정 없이
+            즐길 수 있고, 결과 화면에서 카카오톡이나 링크로 친구에게 공유할 수 있습니다.
+          </Text>
+
+          <div className="mt-10 space-y-7">
+            <div>
+              <Heading level={3} className="text-lg font-bold mb-2">
+                반응 속도 테스트
+              </Heading>
+              <Text className="text-sm leading-6 text-gray-400">
+                화면이 초록색으로 바뀌는 순간 최대한 빠르게 클릭해 반응 시간을 재는
+                게임입니다. 2~3초의 무작위 대기 뒤에 신호가 뜨기 때문에 미리 예측할 수
+                없고, 성급하게 누르면 그 판은 무효가 됩니다. 3회의 기록을 평균 내어
+                결과를 보여줍니다.
+              </Text>
+            </div>
+            <div>
+              <Heading level={3} className="text-lg font-bold mb-2">
+                1 to 25 스피드 터치
+              </Heading>
+              <Text className="text-sm leading-6 text-gray-400">
+                5×5로 흩어진 숫자를 1부터 25까지 순서대로 누르는 게임입니다. 순서를
+                건너뛰거나 이미 누른 타일을 다시 누르면 0.5초 패널티가 붙습니다. 눈으로
+                숫자를 찾고 손가락으로 누르는 과정이 모두 기록에 반영됩니다.
+              </Text>
+            </div>
+            <div>
+              <Heading level={3} className="text-lg font-bold mb-2">
+                10초 감각 테스트
+              </Heading>
+              <Text className="text-sm leading-6 text-gray-400">
+                타이머가 보이지 않는 상태에서 10초를 세어 딱 맞는 순간에 멈추는
+                게임입니다. 3회 도전의 오차 절댓값을 모두 더한 총오차가 낮을수록
+                정확하며, 손가락 감각과 속으로 세는 리듬이 결과를 가릅니다.
+              </Text>
+            </div>
+          </div>
+
+          <div className="mt-10">
+            <Heading level={3} className="text-lg font-bold mb-3">
+              등급 기준 한눈에 보기
+            </Heading>
+            <table className="w-full border-collapse text-left text-sm text-gray-300">
+              <thead>
+                <tr className="border-b border-gray-700 text-gray-200">
+                  <th className="py-2 pr-3 font-bold">게임</th>
+                  <th className="py-2 pr-3 font-bold">S</th>
+                  <th className="py-2 pr-3 font-bold">A</th>
+                  <th className="py-2 pr-3 font-bold">B</th>
+                  <th className="py-2 font-bold">C</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b border-gray-800">
+                  <td className="py-2 pr-3">1 to 25</td>
+                  <td className="py-2 pr-3">14초 이하</td>
+                  <td className="py-2 pr-3">18초 이하</td>
+                  <td className="py-2 pr-3">24초 이하</td>
+                  <td className="py-2">32초 이하</td>
+                </tr>
+                <tr>
+                  <td className="py-2 pr-3">10초 감각</td>
+                  <td className="py-2 pr-3">평균오차 0.12초</td>
+                  <td className="py-2 pr-3">0.35초</td>
+                  <td className="py-2 pr-3">0.70초</td>
+                  <td className="py-2">1.20초</td>
+                </tr>
+              </tbody>
+            </table>
+            <Text className="mt-2 text-xs text-gray-500">
+              기준을 넘으면 D등급입니다. 반응 속도 테스트는 등급 대신 3회 평균
+              밀리초(ms)를 보여줍니다.
+            </Text>
+          </div>
+
+          <div className="mt-10">
+            <Heading level={3} className="text-lg font-bold mb-3">
+              더 잘하기 위한 팁
+            </Heading>
+            <ul className="space-y-2 pl-5 list-disc text-sm leading-6 text-gray-400">
+              <li>
+                반응 속도는 신호가 뜨기 전에 미리 긴장하지 말고, 초록색이 된 뒤에
+                움직여야 합니다. 예측해서 누르면 기록이 무효가 됩니다.
+              </li>
+              <li>
+                1 to 25는 다음 숫자를 미리 눈으로 찾아두고 손가락은 화면 가까이에 두면
+                빨라집니다. 양손을 번갈아 쓰면 이동 거리를 줄일 수 있습니다.
+              </li>
+              <li>
+                10초 감각은 &ldquo;하나, 둘, 셋…&rdquo;처럼 일정한 속도로 세는 편이
+                정확합니다. 첫 판에서 감을 잡고 2·3판에서 보정해 보세요.
+              </li>
+              <li>같은 게임을 반복하면 기록이 쌓여 내 최고 기록과 바로 비교할 수 있습니다.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
     </div>
   );
 };
