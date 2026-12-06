@@ -69,6 +69,17 @@ const MainContent: React.FC = () => {
                 정확하며, 손가락 감각과 속으로 세는 리듬이 결과를 가릅니다.
               </Text>
             </div>
+            <div>
+              <Heading level={3} className="text-lg font-bold mb-2">
+                색깔 스트룹 테스트
+              </Heading>
+              <Text className="text-sm leading-6 text-gray-400">
+                &ldquo;빨강&rdquo;이라는 글자가 파란색으로 칠해져 있을 때, 뜻은 무시하고
+                칠해진 색을 고르는 게임입니다. 20문제를 푸는 데 걸린 총 시간에
+                오답 패널티(1초)를 더해 기록을 만들기 때문에, 읽으려는 습관을 얼마나
+                잘 참는지가 점수를 가릅니다.
+              </Text>
+            </div>
           </div>
 
           <div className="mt-10">
@@ -93,12 +104,19 @@ const MainContent: React.FC = () => {
                   <td className="py-2 pr-3">24초 이하</td>
                   <td className="py-2">32초 이하</td>
                 </tr>
-                <tr>
+                <tr className="border-b border-gray-800">
                   <td className="py-2 pr-3">10초 감각</td>
                   <td className="py-2 pr-3">평균오차 0.12초</td>
                   <td className="py-2 pr-3">0.35초</td>
                   <td className="py-2 pr-3">0.70초</td>
                   <td className="py-2">1.20초</td>
+                </tr>
+                <tr>
+                  <td className="py-2 pr-3">스트룹</td>
+                  <td className="py-2 pr-3">총 16초 이하</td>
+                  <td className="py-2 pr-3">19초 이하</td>
+                  <td className="py-2 pr-3">23초 이하</td>
+                  <td className="py-2">28초 이하</td>
                 </tr>
               </tbody>
             </table>
@@ -124,6 +142,10 @@ const MainContent: React.FC = () => {
               <li>
                 10초 감각은 &ldquo;하나, 둘, 셋…&rdquo;처럼 일정한 속도로 세는 편이
                 정확합니다. 첫 판에서 감을 잡고 2·3판에서 보정해 보세요.
+              </li>
+              <li>
+                색깔 스트룹은 단어를 읽으려 하면 오히려 느려집니다. 글자를 흐릿하게 보듯
+                두고 색만 판단하고, 네 색의 버튼 위치를 익혀 두면 손이 덜 망설입니다.
               </li>
               <li>같은 게임을 반복하면 기록이 쌓여 내 최고 기록과 바로 비교할 수 있습니다.</li>
             </ul>
