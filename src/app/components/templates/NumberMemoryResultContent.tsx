@@ -130,7 +130,7 @@ export default function NumberMemoryResultContent() {
             </Button>
             <Button
               onClick={handleShare}
-              className="w-full rounded-full bg-yellow-500 px-6 py-3 font-bold text-black transition-colors hover:bg-yellow-400"
+              className="w-full rounded-full border border-gray-600 bg-gray-800 px-6 py-3 font-bold text-white transition-colors hover:bg-gray-700"
             >
               공유하기
             </Button>
