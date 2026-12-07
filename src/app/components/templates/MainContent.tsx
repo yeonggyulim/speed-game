@@ -31,7 +31,8 @@ const MainContent: React.FC = () => {
           </Heading>
           <Text className="text-sm leading-6 text-gray-300">
             스피드 게임은 회원가입이나 앱 설치 없이 브라우저에서 바로 즐기는 무료 미니게임
-            모음입니다. 반응 속도, 순간 판단력, 시간 감각을 각각 다른 방식으로 측정하며, 모든
+            모음입니다. 반응 속도, 순간 판단력, 시간 감각, 기억력을 각각 다른 방식으로
+            측정하며, 모든
             게임은 한 판에 10~40초면 끝나 이동 중이나 잠깐 쉬는 시간에도 부담 없이 도전할 수
             있습니다. 점수는 서버가 아닌 내 브라우저에만 저장되므로 개인정보 걱정 없이
             즐길 수 있고, 결과 화면에서 카카오톡이나 링크로 친구에게 공유할 수 있습니다.
@@ -80,6 +81,17 @@ const MainContent: React.FC = () => {
                 잘 참는지가 점수를 가릅니다.
               </Text>
             </div>
+            <div>
+              <Heading level={3} className="text-lg font-bold mb-2">
+                순간 숫자 암기
+              </Heading>
+              <Text className="text-sm leading-6 text-gray-400">
+                1.2~1.8초만 보이는 숫자를 외워 그대로 입력하는 게임입니다. 3자리에서
+                시작해 한 번 맞힐 때마다 한 자리씩 늘어나고, 자릿수가 커질수록 보여 주는
+                시간은 짧아집니다. 한 번이라도 틀리면 끝나며, 한 번에 성공한 최고 자릿수가
+                기록이 됩니다.
+              </Text>
+            </div>
           </div>
 
           <div className="mt-10">
@@ -118,6 +130,13 @@ const MainContent: React.FC = () => {
                   <td className="py-2 pr-3">23초 이하</td>
                   <td className="py-2">28초 이하</td>
                 </tr>
+                <tr>
+                  <td className="py-2 pr-3">숫자 암기</td>
+                  <td className="py-2 pr-3">10자리 이상</td>
+                  <td className="py-2 pr-3">8자리 이상</td>
+                  <td className="py-2 pr-3">6자리 이상</td>
+                  <td className="py-2">4자리 이상</td>
+                </tr>
               </tbody>
             </table>
             <Text className="mt-2 text-xs text-gray-500">
@@ -146,6 +165,10 @@ const MainContent: React.FC = () => {
               <li>
                 색깔 스트룹은 단어를 읽으려 하면 오히려 느려집니다. 글자를 흐릿하게 보듯
                 두고 색만 판단하고, 네 색의 버튼 위치를 익혀 두면 손이 덜 망설입니다.
+              </li>
+              <li>
+                순간 숫자 암기는 7자리가 넘어가면 두세 자리씩 끊어 덩어리로 외우세요.
+                머릿속으로 소리 내어 읽으면 리듬이 남아 기억이 오래갑니다.
               </li>
               <li>같은 게임을 반복하면 기록이 쌓여 내 최고 기록과 바로 비교할 수 있습니다.</li>
             </ul>
