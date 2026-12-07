@@ -175,7 +175,15 @@ const NumberMemoryGame: React.FC = () => {
   const isInput = phase === "input";
   const keypadEnabled = isInput;
   const digitBoxCount = target.length;
-  const showSize = target.length > 8 ? "text-4xl" : target.length > 6 ? "text-5xl" : "text-6xl";
+  const showSize =
+    target.length > 10
+      ? "text-3xl"
+      : target.length > 8
+        ? "text-4xl"
+        : target.length > 6
+          ? "text-5xl"
+          : "text-6xl";
+  const boxTextSize = digitBoxCount > 8 ? "text-xl" : "text-2xl";
 
   const panelBorder =
     phase === "correct"
@@ -232,7 +240,7 @@ const NumberMemoryGame: React.FC = () => {
             <>
               <span className="text-sm text-amber-300">이 숫자를 외우세요</span>
               <span
-                className={`mt-3 select-none font-mono font-black tracking-[0.18em] text-white ${showSize}`}
+                className={`mt-3 select-none break-all px-2 text-center font-mono font-black tracking-[0.18em] text-white ${showSize}`}
               >
                 {target}
               </span>
@@ -252,7 +260,7 @@ const NumberMemoryGame: React.FC = () => {
                 {Array.from({ length: digitBoxCount }, (_, index) => (
                   <span
                     key={index}
-                    className={`flex h-14 max-w-10 flex-1 items-center justify-center rounded-xl border font-mono text-2xl font-black tabular-nums ${
+                    className={`flex h-14 max-w-10 flex-1 items-center justify-center rounded-xl border font-mono font-black tabular-nums ${boxTextSize} ${
                       index < typed.length
                         ? "border-amber-400 bg-amber-500/10 text-white"
                         : "border-gray-700 bg-gray-950 text-gray-700"
