@@ -7,6 +7,7 @@ const GameList: React.FC = () => {
     { title: "10초 감각 테스트", index: 3, src: "/ten-seconds.png", href: "/ten-seconds" },
     { title: "색깔 스트룹 테스트", index: 4, src: "/stroop.png", href: "/stroop" },
     { title: "순간 숫자 암기", index: 5, src: "/number-memory.png", href: "/number-memory" },
+    { title: "스피드 타겟 터치", index: 6, src: "/target-tap.png", href: "/target-tap" },
   ];
 
   return (

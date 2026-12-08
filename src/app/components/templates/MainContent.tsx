@@ -92,6 +92,17 @@ const MainContent: React.FC = () => {
                 기록이 됩니다.
               </Text>
             </div>
+            <div>
+              <Heading level={3} className="text-lg font-bold mb-2">
+                스피드 타겟 터치
+              </Heading>
+              <Text className="text-sm leading-6 text-gray-400">
+                20초 동안 필드에 하나씩 나타나는 빨간 타겟을 최대한 빠르게 누르는
+                게임입니다. 명중할수록 타겟이 작아지고, 5콤보부터 1.25배·10콤보부터
+                1.5배의 점수 배율이 붙습니다. 빈 곳을 누르면 미스로 콤보가 끊기며, 명중 수와
+                평균 반응 속도가 결과에 함께 남습니다.
+              </Text>
+            </div>
           </div>
 
           <div className="mt-10">
@@ -137,6 +148,13 @@ const MainContent: React.FC = () => {
                   <td className="py-2 pr-3">6자리 이상</td>
                   <td className="py-2">4자리 이상</td>
                 </tr>
+                <tr>
+                  <td className="py-2 pr-3">타겟 터치</td>
+                  <td className="py-2 pr-3">34개 이상</td>
+                  <td className="py-2 pr-3">27개 이상</td>
+                  <td className="py-2 pr-3">20개 이상</td>
+                  <td className="py-2">12개 이상</td>
+                </tr>
               </tbody>
             </table>
             <Text className="mt-2 text-xs text-gray-500">
@@ -169,6 +187,11 @@ const MainContent: React.FC = () => {
               <li>
                 순간 숫자 암기는 7자리가 넘어가면 두세 자리씩 끊어 덩어리로 외우세요.
                 머릿속으로 소리 내어 읽으면 리듬이 남아 기억이 오래갑니다.
+              </li>
+              <li>
+                스피드 타겟 터치는 손을 필드 가운데에 띄워 두고 타겟이 나타난 뒤에만
+                움직이세요. 큰 타겟은 중심을 정확히 노리기보다 빠르게 스치는 편이 점수에
+                유리합니다.
               </li>
               <li>같은 게임을 반복하면 기록이 쌓여 내 최고 기록과 바로 비교할 수 있습니다.</li>
             </ul>
