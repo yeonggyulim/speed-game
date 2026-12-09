@@ -31,8 +31,8 @@ const MainContent: React.FC = () => {
           </Heading>
           <Text className="text-sm leading-6 text-gray-300">
             스피드 게임은 회원가입이나 앱 설치 없이 브라우저에서 바로 즐기는 무료 미니게임
-            모음입니다. 반응 속도, 순간 판단력, 시간 감각, 기억력을 각각 다른 방식으로
-            측정하며, 모든
+            모음입니다. 반응 속도, 순간 판단력, 시간 감각, 기억력, 손가락 속도를 각각 다른
+            방식으로 측정하며, 모든
             게임은 한 판에 10~40초면 끝나 이동 중이나 잠깐 쉬는 시간에도 부담 없이 도전할 수
             있습니다. 점수는 서버가 아닌 내 브라우저에만 저장되므로 개인정보 걱정 없이
             즐길 수 있고, 결과 화면에서 카카오톡이나 링크로 친구에게 공유할 수 있습니다.
@@ -103,6 +103,17 @@ const MainContent: React.FC = () => {
                 평균 반응 속도가 결과에 함께 남습니다.
               </Text>
             </div>
+            <div>
+              <Heading level={3} className="text-lg font-bold mb-2">
+                10초 광클 챌린지
+              </Heading>
+              <Text className="text-sm leading-6 text-gray-400">
+                10초 동안 화면을 최대한 많이 두드려 총 터치 수를 재는 게임입니다.
+                필드 어디든, 몇 개의 손가락이든 터치가 인정되며 PC에서는 스페이스바
+                연타로도 칠 수 있습니다. 남은 시간과 실시간 초당 터치 수(CPS) 게이지가
+                함께 표시되고, 1초 동안 가장 많이 친 최고 CPS도 결과에 남습니다.
+              </Text>
+            </div>
           </div>
 
           <div className="mt-10">
@@ -155,6 +166,13 @@ const MainContent: React.FC = () => {
                   <td className="py-2 pr-3">20개 이상</td>
                   <td className="py-2">12개 이상</td>
                 </tr>
+                <tr>
+                  <td className="py-2 pr-3">10초 광클</td>
+                  <td className="py-2 pr-3">80회 이상</td>
+                  <td className="py-2 pr-3">65회 이상</td>
+                  <td className="py-2 pr-3">50회 이상</td>
+                  <td className="py-2">35회 이상</td>
+                </tr>
               </tbody>
             </table>
             <Text className="mt-2 text-xs text-gray-500">
@@ -192,6 +210,11 @@ const MainContent: React.FC = () => {
                 스피드 타겟 터치는 손을 필드 가운데에 띄워 두고 타겟이 나타난 뒤에만
                 움직이세요. 큰 타겟은 중심을 정확히 노리기보다 빠르게 스치는 편이 점수에
                 유리합니다.
+              </li>
+              <li>
+                10초 광클은 검지 두 개를 번갈아 쓰면 한 손가락보다 훨씬 빠릅니다. PC에서는
+                스페이스바를 짧게 누르고 떼기를 반복하세요. 누르고 있을 때의 자동 반복은
+                세지 않습니다.
               </li>
               <li>같은 게임을 반복하면 기록이 쌓여 내 최고 기록과 바로 비교할 수 있습니다.</li>
             </ul>

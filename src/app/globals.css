@@ -26,8 +26,38 @@ body {
     rgb(var(--background-start-rgb));
 }
 
+@keyframes tap-float {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -190%) scale(1.35);
+  }
+}
+
+@keyframes tap-ring {
+  0% {
+    opacity: 0.9;
+    transform: translate(-50%, -50%) scale(0.35);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1.6);
+  }
+}
+
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  }
+
+  .animate-tap-float {
+    animation: tap-float 550ms ease-out forwards;
+  }
+
+  .animate-tap-ring {
+    animation: tap-ring 420ms ease-out forwards;
   }
 }
