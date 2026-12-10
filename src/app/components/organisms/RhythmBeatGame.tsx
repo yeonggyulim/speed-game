@@ -410,7 +410,7 @@ const RhythmBeatGame: React.FC = () => {
 
         {phase === "playing" && (
           <>
-            <div className="pointer-events-none absolute inset-x-4 top-3">
+            <div className="pointer-events-none absolute inset-x-4 top-12">
               <div className="h-1.5 overflow-hidden rounded-full bg-white/10">
                 <div
                   className="h-full rounded-full bg-sky-500 transition-[width] duration-150"
