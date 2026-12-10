@@ -48,9 +48,28 @@ body {
   }
 }
 
+@keyframes judge-pop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.6);
+  }
+  25% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.15);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  }
+
+  .animate-judge-pop {
+    animation: judge-pop 620ms ease-out forwards;
   }
 
   .animate-tap-float {

@@ -114,6 +114,18 @@ const MainContent: React.FC = () => {
                 함께 표시되고, 1초 동안 가장 많이 친 최고 CPS도 결과에 남습니다.
               </Text>
             </div>
+            <div>
+              <Heading level={3} className="text-lg font-bold mb-2">
+                리듬 박자 챌린지
+              </Heading>
+              <Text className="text-sm leading-6 text-gray-400">
+                일정한 간격으로 흘러오는 24개의 박자를 오른쪽 판정선에 정확히 맞춰
+                터치하는 게임입니다. 판정선과의 오차가 ±45ms면 PERFECT, ±100ms면
+                GREAT, ±160ms면 GOOD으로 점수가 매겨지고, 박자를 놓치면 MISS가
+                됩니다. 소리를 켜면 박자마다 클릭 소리가 나서 귀로 박자를 잡을 수
+                있습니다.
+              </Text>
+            </div>
           </div>
 
           <div className="mt-10">
@@ -173,6 +185,13 @@ const MainContent: React.FC = () => {
                   <td className="py-2 pr-3">50회 이상</td>
                   <td className="py-2">35회 이상</td>
                 </tr>
+                <tr>
+                  <td className="py-2 pr-3">리듬 박자</td>
+                  <td className="py-2 pr-3">2200점 이상</td>
+                  <td className="py-2 pr-3">1900점 이상</td>
+                  <td className="py-2 pr-3">1550점 이상</td>
+                  <td className="py-2">1150점 이상</td>
+                </tr>
               </tbody>
             </table>
             <Text className="mt-2 text-xs text-gray-500">
@@ -215,6 +234,10 @@ const MainContent: React.FC = () => {
                 10초 광클은 검지 두 개를 번갈아 쓰면 한 손가락보다 훨씬 빠릅니다. PC에서는
                 스페이스바를 짧게 누르고 떼기를 반복하세요. 누르고 있을 때의 자동 반복은
                 세지 않습니다.
+              </li>
+              <li>
+                리듬 박자는 소리를 켜고 박자를 세며 치는 편이 정확합니다. 판정선을
+                손가락으로 가리지 말고 화면 아래쪽을 가볍게 두드리세요.
               </li>
               <li>같은 게임을 반복하면 기록이 쌓여 내 최고 기록과 바로 비교할 수 있습니다.</li>
             </ul>

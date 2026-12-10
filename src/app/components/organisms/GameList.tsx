@@ -9,6 +9,7 @@ const GameList: React.FC = () => {
     { title: "순간 숫자 암기", index: 5, src: "/number-memory.png", href: "/number-memory" },
     { title: "스피드 타겟 터치", index: 6, src: "/target-tap.png", href: "/target-tap" },
     { title: "10초 광클 챌린지", index: 7, src: "/tap-speed.png", href: "/tap-speed" },
+    { title: "리듬 박자 챌린지", index: 8, src: "/rhythm-beat.png", href: "/rhythm-beat" },
   ];
 
   return (
