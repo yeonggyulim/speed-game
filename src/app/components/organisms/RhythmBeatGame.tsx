@@ -484,7 +484,7 @@ const RhythmBeatGame: React.FC = () => {
             {lastJudge && (
               <span
                 key={lastJudge.id}
-                className={`animate-judge-pop pointer-events-none absolute top-[70%] -translate-x-1/2 whitespace-nowrap text-2xl font-black ${JUDGEMENT_TEXT_CLASS[lastJudge.judgement]}`}
+                className={`animate-judge-pop pointer-events-none absolute top-[70%] -translate-x-1/2 whitespace-nowrap text-xl font-black sm:text-2xl ${JUDGEMENT_TEXT_CLASS[lastJudge.judgement]}`}
                 style={{ left: `${HIT_LINE_PERCENT}%` }}
               >
                 {JUDGEMENT_LABEL[lastJudge.judgement]}
