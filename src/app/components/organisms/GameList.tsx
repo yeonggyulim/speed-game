@@ -10,6 +10,7 @@ const GameList: React.FC = () => {
     { title: "스피드 타겟 터치", index: 6, src: "/target-tap.png", href: "/target-tap" },
     { title: "10초 광클 챌린지", index: 7, src: "/tap-speed.png", href: "/tap-speed" },
     { title: "리듬 박자 챌린지", index: 8, src: "/rhythm-beat.png", href: "/rhythm-beat" },
+    { title: "청개구리 가위바위보", index: 9, src: "/rps-rush.png", href: "/rps-rush" },
   ];
 
   return (

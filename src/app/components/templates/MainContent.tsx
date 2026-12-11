@@ -126,6 +126,17 @@ const MainContent: React.FC = () => {
                 있습니다.
               </Text>
             </div>
+            <div>
+              <Heading level={3} className="text-lg font-bold mb-2">
+                청개구리 가위바위보
+              </Heading>
+              <Text className="text-sm leading-6 text-gray-400">
+                상대의 손과 함께 뜨는 &lsquo;이겨라!&rsquo;와 &lsquo;져라!&rsquo; 지시어에 맞춰
+                알맞은 손을 빠르게 내는 게임입니다. 총 20문제를 돌파하는 순수 시간에
+                오답 패널티(개당 +1.0초)가 더해지며, 져야 하는 순간의 본능적 망설임을
+                얼마나 빨리 극복하느냐가 기록을 결정합니다.
+              </Text>
+            </div>
           </div>
 
           <div className="mt-10">
@@ -192,6 +203,13 @@ const MainContent: React.FC = () => {
                   <td className="py-2 pr-3">1550점 이상</td>
                   <td className="py-2">1150점 이상</td>
                 </tr>
+                <tr>
+                  <td className="py-2 pr-3">청개구리</td>
+                  <td className="py-2 pr-3">12초 이하</td>
+                  <td className="py-2 pr-3">16초 이하</td>
+                  <td className="py-2 pr-3">21초 이하</td>
+                  <td className="py-2">27초 이하</td>
+                </tr>
               </tbody>
             </table>
             <Text className="mt-2 text-xs text-gray-500">
@@ -238,6 +256,10 @@ const MainContent: React.FC = () => {
               <li>
                 리듬 박자는 소리를 켜고 박자를 세며 치는 편이 정확합니다. 판정선을
                 손가락으로 가리지 말고 화면 아래쪽을 가볍게 두드리세요.
+              </li>
+              <li>
+                청개구리 가위바위보는 상대 손보다 지시어의 색상(초록: 이겨라, 빨강: 져라)을
+                먼저 보세요. 색으로 행동 방침을 먼저 정하면 손가락이 덜 꼬입니다.
               </li>
               <li>같은 게임을 반복하면 기록이 쌓여 내 최고 기록과 바로 비교할 수 있습니다.</li>
             </ul>
