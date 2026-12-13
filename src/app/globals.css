@@ -63,9 +63,28 @@ body {
   }
 }
 
+@keyframes mole-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(45%) scale(0.75);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(-6%) scale(1.06);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  }
+
+  .animate-mole-pop {
+    animation: mole-pop 170ms ease-out;
   }
 
   .animate-judge-pop {

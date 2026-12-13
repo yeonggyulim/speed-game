@@ -148,6 +148,17 @@ const MainContent: React.FC = () => {
                 1.5초 차감됩니다.
               </Text>
             </div>
+            <div>
+              <Heading level={3} className="text-lg font-bold mb-2">
+                두더지 스피드 잡기
+              </Heading>
+              <Text className="text-sm leading-6 text-gray-400">
+                20초 동안 3×3 구멍에서 불쑥 올라오는 두더지를 최대한 많이 잡는
+                게임입니다. 두더지는 잠깐 머물다 스스로 내려가고, 잡은 수가 늘수록
+                나오는 간격과 머무는 시간이 짧아집니다. 빈 구멍을 누르면 남은 시간이
+                0.8초씩 깎입니다.
+              </Text>
+            </div>
           </div>
 
           <div className="mt-10">
@@ -228,6 +239,13 @@ const MainContent: React.FC = () => {
                   <td className="py-2 pr-3">12단계 이상</td>
                   <td className="py-2">7단계 이상</td>
                 </tr>
+                <tr>
+                  <td className="py-2 pr-3">두더지</td>
+                  <td className="py-2 pr-3">30마리 이상</td>
+                  <td className="py-2 pr-3">24마리 이상</td>
+                  <td className="py-2 pr-3">18마리 이상</td>
+                  <td className="py-2">10마리 이상</td>
+                </tr>
               </tbody>
             </table>
             <Text className="mt-2 text-xs text-gray-500">
@@ -282,6 +300,10 @@ const MainContent: React.FC = () => {
               <li>
                 절대 색감 테스트는 한 칸씩 뜯어보기보다 격자 가운데를 살짝 흐리게 바라보면
                 다른 색이 먼저 눈에 띕니다. 화면 밝기를 높이면 구별이 쉬워집니다.
+              </li>
+              <li>
+                두더지 스피드 잡기는 격자 전체를 흐릿하게 보면서 손가락을 화면 가까이
+                띄워 두세요. 두더지가 내려간 구멍을 다시 누르면 시간만 깎입니다.
               </li>
               <li>같은 게임을 반복하면 기록이 쌓여 내 최고 기록과 바로 비교할 수 있습니다.</li>
             </ul>

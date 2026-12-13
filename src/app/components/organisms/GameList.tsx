@@ -12,6 +12,7 @@ const GameList: React.FC = () => {
     { title: "리듬 박자 챌린지", index: 8, src: "/rhythm-beat.png", href: "/rhythm-beat" },
     { title: "청개구리 가위바위보", index: 9, src: "/rps-rush.png", href: "/rps-rush" },
     { title: "절대 색감 테스트", index: 10, src: "/color-spot.png", href: "/color-spot" },
+    { title: "두더지 스피드 잡기", index: 11, src: "/mole-rush.png", href: "/mole-rush" },
   ];
 
   return (
