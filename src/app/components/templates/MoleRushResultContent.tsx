@@ -93,7 +93,7 @@ export default function MoleRushResultContent() {
               {caught}
               <span className="ml-1 text-2xl font-bold">마리</span>
             </p>
-            {isNewRecord && (
+            {isNewRecord && caught > 0 && (
               <Badge className="mt-3 border-yellow-300 bg-yellow-400/15 text-yellow-300">
                 🏆 신기록 달성!
               </Badge>

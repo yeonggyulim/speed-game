@@ -380,7 +380,7 @@ export default function MoleRushGame() {
               줄어듭니다.
             </Text>
 
-            {bestCaught !== null && (
+            {bestCaught !== null && bestCaught > 0 && (
               <div className="mt-4 rounded-xl border border-gray-800 bg-black/50 px-4 py-2 text-sm text-gray-300">
                 내 최고 기록:{" "}
                 <span className="font-bold text-yellow-300">{bestCaught}마리</span>
