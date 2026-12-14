@@ -159,6 +159,17 @@ const MainContent: React.FC = () => {
                 0.8초씩 깎입니다.
               </Text>
             </div>
+            <div>
+              <Heading level={3} className="text-lg font-bold mb-2">
+                화살표 러시
+              </Heading>
+              <Text className="text-sm leading-6 text-gray-400">
+                20초 동안 화면에 하나씩 뜨는 화살표를 보고 같은 방향을 빠르게 누르는
+                게임입니다. 대부분은 화살표 방향 그대로지만, 빨간 화살표는 반대로 눌러야
+                합니다. 방향을 틀리면 남은 시간이 1초 깎이고 콤보가 끊기며, 맞힌 화살표
+                수가 늘수록 머무는 시간이 1.6초에서 0.85초까지 짧아집니다.
+              </Text>
+            </div>
           </div>
 
           <div className="mt-10">
@@ -246,6 +257,13 @@ const MainContent: React.FC = () => {
                   <td className="py-2 pr-3">18마리 이상</td>
                   <td className="py-2">10마리 이상</td>
                 </tr>
+                <tr>
+                  <td className="py-2 pr-3">화살표 러시</td>
+                  <td className="py-2 pr-3">8000점 이상</td>
+                  <td className="py-2 pr-3">6200점 이상</td>
+                  <td className="py-2 pr-3">4500점 이상</td>
+                  <td className="py-2">2800점 이상</td>
+                </tr>
               </tbody>
             </table>
             <Text className="mt-2 text-xs text-gray-500">
@@ -304,6 +322,11 @@ const MainContent: React.FC = () => {
               <li>
                 두더지 스피드 잡기는 격자 전체를 흐릿하게 보면서 손가락을 화면 가까이
                 띄워 두세요. 두더지가 내려간 구멍을 다시 누르면 시간만 깎입니다.
+              </li>
+              <li>
+                화살표 러시는 화살표 모양보다 색을 먼저 보세요. 파란 화살표는 그대로, 빨간
+                화살표는 반대로 — 규칙을 색으로 정해 두면 손이 덜 망설입니다. 틀리면 1초가
+                깎이므로 애매할 때는 0.2초 더 보고 확실하게 누르는 편이 좋습니다.
               </li>
               <li>같은 게임을 반복하면 기록이 쌓여 내 최고 기록과 바로 비교할 수 있습니다.</li>
             </ul>

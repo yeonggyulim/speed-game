@@ -13,6 +13,7 @@ const GameList: React.FC = () => {
     { title: "청개구리 가위바위보", index: 9, src: "/rps-rush.png", href: "/rps-rush" },
     { title: "절대 색감 테스트", index: 10, src: "/color-spot.png", href: "/color-spot" },
     { title: "두더지 스피드 잡기", index: 11, src: "/mole-rush.png", href: "/mole-rush" },
+    { title: "화살표 러시", index: 12, src: "/arrow-rush.png", href: "/arrow-rush" },
   ];
 
   return (

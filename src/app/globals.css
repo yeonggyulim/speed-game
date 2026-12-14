@@ -78,6 +78,21 @@ body {
   }
 }
 
+@keyframes arrow-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  55% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
 @layer utilities {
   .text-balance {
     text-wrap: balance;
@@ -85,6 +100,10 @@ body {
 
   .animate-mole-pop {
     animation: mole-pop 170ms ease-out;
+  }
+
+  .animate-arrow-pop {
+    animation: arrow-pop 150ms ease-out;
   }
 
   .animate-judge-pop {
