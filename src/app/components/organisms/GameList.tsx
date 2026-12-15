@@ -14,6 +14,7 @@ const GameList: React.FC = () => {
     { title: "절대 색감 테스트", index: 10, src: "/color-spot.png", href: "/color-spot" },
     { title: "두더지 스피드 잡기", index: 11, src: "/mole-rush.png", href: "/mole-rush" },
     { title: "화살표 러시", index: 12, src: "/arrow-rush.png", href: "/arrow-rush" },
+    { title: "암산 연산 러시", index: 13, src: "/math-rush.png", href: "/math-rush" },
   ];
 
   return (

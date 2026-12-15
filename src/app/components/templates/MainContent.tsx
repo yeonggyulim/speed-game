@@ -170,6 +170,17 @@ const MainContent: React.FC = () => {
                 수가 늘수록 머무는 시간이 1.6초에서 0.85초까지 짧아집니다.
               </Text>
             </div>
+            <div>
+              <Heading level={3} className="text-lg font-bold mb-2">
+                암산 연산 러시
+              </Heading>
+              <Text className="text-sm leading-6 text-gray-400">
+                20초 동안 화면에 뜨는 계산식의 정답을 보기 네 개 중에서 고르는 게임입니다.
+                두 자리 더하기·빼기로 시작해 곱셈과 나눗셈이 차례로 섞이고, 4문제를 맞힐
+                때마다 난이도가 한 단계 올라갑니다. 틀린 보기를 고르면 남은 시간이
+                1.5초 깎이고 콤보가 끊기며, 빠르게 풀수록 속도 보너스가 커집니다.
+              </Text>
+            </div>
           </div>
 
           <div className="mt-10">
@@ -264,6 +275,13 @@ const MainContent: React.FC = () => {
                   <td className="py-2 pr-3">4500점 이상</td>
                   <td className="py-2">2800점 이상</td>
                 </tr>
+                <tr>
+                  <td className="py-2 pr-3">암산 러시</td>
+                  <td className="py-2 pr-3">2700점 이상</td>
+                  <td className="py-2 pr-3">1900점 이상</td>
+                  <td className="py-2 pr-3">1300점 이상</td>
+                  <td className="py-2">700점 이상</td>
+                </tr>
               </tbody>
             </table>
             <Text className="mt-2 text-xs text-gray-500">
@@ -327,6 +345,10 @@ const MainContent: React.FC = () => {
                 화살표 러시는 화살표 모양보다 색을 먼저 보세요. 파란 화살표는 그대로, 빨간
                 화살표는 반대로 — 규칙을 색으로 정해 두면 손이 덜 망설입니다. 틀리면 1초가
                 깎이므로 애매할 때는 0.2초 더 보고 확실하게 누르는 편이 좋습니다.
+              </li>
+              <li>
+                암산 러시는 계산을 끝내기 전에 보기부터 훑어보세요. 끝자리 숫자만 비교해도
+                오답 두세 개가 지워지고, 곱셈은 10의 자리를 먼저 계산하면 빨라집니다.
               </li>
               <li>같은 게임을 반복하면 기록이 쌓여 내 최고 기록과 바로 비교할 수 있습니다.</li>
             </ul>
