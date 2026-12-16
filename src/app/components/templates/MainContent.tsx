@@ -181,6 +181,17 @@ const MainContent: React.FC = () => {
                 1.5초 깎이고 콤보가 끊기며, 빠르게 풀수록 속도 보너스가 커집니다.
               </Text>
             </div>
+            <div>
+              <Heading level={3} className="text-lg font-bold mb-2">
+                기억의 카드 짝맞추기
+              </Heading>
+              <Text className="text-sm leading-6 text-gray-400">
+                45초 동안 4×4 카드 16장을 뒤집어 같은 그림 8쌍을 맞히는 기억력
+                게임입니다. 짝이 아닌 카드는 0.7초 동안 보였다가 다시 덮이고, 짝을 맞힐
+                때마다 150점을 받습니다. 제한 시간 안에 8쌍을 모두 맞히면 남은 시간
+                1초당 100점이 보너스로 더해집니다.
+              </Text>
+            </div>
           </div>
 
           <div className="mt-10">
@@ -282,6 +293,13 @@ const MainContent: React.FC = () => {
                   <td className="py-2 pr-3">1300점 이상</td>
                   <td className="py-2">700점 이상</td>
                 </tr>
+                <tr>
+                  <td className="py-2 pr-3">카드 짝맞추기</td>
+                  <td className="py-2 pr-3">4100점 이상</td>
+                  <td className="py-2 pr-3">3400점 이상</td>
+                  <td className="py-2 pr-3">2400점 이상</td>
+                  <td className="py-2">1200점 이상</td>
+                </tr>
               </tbody>
             </table>
             <Text className="mt-2 text-xs text-gray-500">
@@ -349,6 +367,11 @@ const MainContent: React.FC = () => {
               <li>
                 암산 러시는 계산을 끝내기 전에 보기부터 훑어보세요. 끝자리 숫자만 비교해도
                 오답 두세 개가 지워지고, 곱셈은 10의 자리를 먼저 계산하면 빨라집니다.
+              </li>
+              <li>
+                카드 짝맞추기는 짝이 아닌 두 장의 위치를 꼭 기억해 두세요. 모르는 카드를
+                먼저 뒤집고, 아까 본 그림이 나오면 그 카드와 짝지어 바로 맞히면 시간을
+                아낄 수 있습니다.
               </li>
               <li>같은 게임을 반복하면 기록이 쌓여 내 최고 기록과 바로 비교할 수 있습니다.</li>
             </ul>

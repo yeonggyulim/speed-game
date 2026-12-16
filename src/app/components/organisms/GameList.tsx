@@ -15,6 +15,7 @@ const GameList: React.FC = () => {
     { title: "두더지 스피드 잡기", index: 11, src: "/mole-rush.png", href: "/mole-rush" },
     { title: "화살표 러시", index: 12, src: "/arrow-rush.png", href: "/arrow-rush" },
     { title: "암산 연산 러시", index: 13, src: "/math-rush.png", href: "/math-rush" },
+    { title: "기억의 카드 짝맞추기", index: 14, src: "/card-match.png", href: "/card-match" },
   ];
 
   return (
