@@ -117,13 +117,13 @@ export default function SimonPatternResultContent() {
           </div>
 
           <div className="mt-6 grid grid-cols-3 gap-2">
-            <ResultStat label="완성한 최고 순서" value={`${maxLength}개`} />
-            <ResultStat label="도전한 순서" value={`${reachedLength}개`} />
+            <ResultStat label="최고 순서" value={`${maxLength}개`} />
+            <ResultStat label="도전 순서" value={`${reachedLength}개`} />
             <ResultStat label="플레이 시간" value={`${playSeconds}초`} />
           </div>
 
           <div className="mt-4 grid grid-cols-3 gap-2">
-            <ResultStat label="완성한 라운드" value={`${clearedRounds}판`} />
+            <ResultStat label="완성 라운드" value={`${clearedRounds}판`} />
             <ResultStat label="정확한 입력" value={`${correctTaps}회`} />
             <ResultStat label="종료 원인" value={endReason} />
           </div>
