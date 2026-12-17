@@ -16,6 +16,7 @@ const GameList: React.FC = () => {
     { title: "화살표 러시", index: 12, src: "/arrow-rush.png", href: "/arrow-rush" },
     { title: "암산 연산 러시", index: 13, src: "/math-rush.png", href: "/math-rush" },
     { title: "기억의 카드 짝맞추기", index: 14, src: "/card-match.png", href: "/card-match" },
+    { title: "사이먼 패턴 기억", index: 15, src: "/simon-pattern.png", href: "/simon-pattern" },
   ];
 
   return (

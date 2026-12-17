@@ -192,6 +192,17 @@ const MainContent: React.FC = () => {
                 1초당 100점이 보너스로 더해집니다.
               </Text>
             </div>
+            <div>
+              <Heading level={3} className="text-lg font-bold mb-2">
+                사이먼 패턴 기억
+              </Heading>
+              <Text className="text-sm leading-6 text-gray-400">
+                네 개의 패드(초록·빨강·노랑·파랑)가 차례로 켜지는 순서를 기억하고 그대로
+                따라 누르는 게임입니다. 3개 순서로 시작해 한 라운드를 완성할 때마다
+                하나씩 길어지고, 순서가 길어질수록 켜지는 시간과 입력 제한 시간이
+                짧아집니다. 틀린 패드를 누르면 바로 끝나며, 15개까지 완성하면 완주입니다.
+              </Text>
+            </div>
           </div>
 
           <div className="mt-10">
@@ -300,6 +311,13 @@ const MainContent: React.FC = () => {
                   <td className="py-2 pr-3">2400점 이상</td>
                   <td className="py-2">1200점 이상</td>
                 </tr>
+                <tr>
+                  <td className="py-2 pr-3">사이먼 패턴</td>
+                  <td className="py-2 pr-3">12개 이상</td>
+                  <td className="py-2 pr-3">10개 이상</td>
+                  <td className="py-2 pr-3">8개 이상</td>
+                  <td className="py-2">6개 이상</td>
+                </tr>
               </tbody>
             </table>
             <Text className="mt-2 text-xs text-gray-500">
@@ -372,6 +390,11 @@ const MainContent: React.FC = () => {
                 카드 짝맞추기는 짝이 아닌 두 장의 위치를 꼭 기억해 두세요. 모르는 카드를
                 먼저 뒤집고, 아까 본 그림이 나오면 그 카드와 짝지어 바로 맞히면 시간을
                 아낄 수 있습니다.
+              </li>
+              <li>
+                사이먼 패턴 기억은 순서를 두세 개씩 묶어 덩어리로 외우고, 소리를 켜 패드마다
+                다른 음높이로 순서를 함께 기억하세요. 순서를 다 본 뒤에는 망설이지 말고
+                빠르게 눌러야 제한 시간 안에 여유가 생깁니다.
               </li>
               <li>같은 게임을 반복하면 기록이 쌓여 내 최고 기록과 바로 비교할 수 있습니다.</li>
             </ul>
