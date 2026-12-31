@@ -2,21 +2,37 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "@organisms/NavBar";
 import Footer from "@organisms/Footer";
+import JsonLd from "@organisms/JsonLd";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import KaKaoAdFit from "@organisms/KaKaoAdFit";
 import KaKaoScript from "@organisms/KaKaoScript";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "./lib/site";
 
-const SITE_URL = "https://speed-game-test.netlify.app";
+const HOME_TITLE =
+  "스피드 게임 | 반응 속도·순간 판단·기억력 무료 미니게임 15종";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "스피드 게임",
-  description: "스피드 게임을 플레이 하기 위한 사이트입니다.",
+  title: {
+    default: HOME_TITLE,
+    template: `%s | ${SITE_NAME}`,
+  },
+  description: SITE_DESCRIPTION,
+  keywords: [
+    "스피드 게임",
+    "반응 속도 테스트",
+    "순간 판단",
+    "기억력 테스트",
+    "무료 미니게임",
+    "브라우저 게임",
+    "스트룹 테스트",
+    "10초 감각 테스트",
+  ],
   openGraph: {
-    title: "스피드 게임",
-    description: "스피드 게임을 플레이 하기 위한 사이트입니다.",
+    title: HOME_TITLE,
+    description: SITE_DESCRIPTION,
     url: SITE_URL,
-    siteName: "스피드 게임",
+    siteName: SITE_NAME,
     type: "website",
     locale: "ko_KR",
     images: [
@@ -30,8 +46,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "스피드 게임",
-    description: "스피드 게임을 플레이 하기 위한 사이트입니다.",
+    title: HOME_TITLE,
+    description: SITE_DESCRIPTION,
     images: ["/og-number-touch.jpg"],
   },
   verification: {
@@ -40,6 +56,21 @@ export const metadata: Metadata = {
   other: {
     'naver-site-verification': 'abdc6064da9400e80442e96f822c69ed92f9c44e',
   }
+};
+
+const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: SITE_NAME,
+  alternateName: "Speed Game",
+  url: SITE_URL,
+  description: SITE_DESCRIPTION,
+  inLanguage: "ko",
+  publisher: {
+    "@type": "Organization",
+    name: SITE_NAME,
+    url: SITE_URL,
+  },
 };
 
 export default function RootLayout({
@@ -57,6 +88,7 @@ export default function RootLayout({
         />
       </head>
       <body className="bg-black text-white flex flex-col min-h-screen">
+        <JsonLd data={websiteJsonLd} />
         <KaKaoScript />
         <Navbar />
         <main className="flex-grow">{children}</main>

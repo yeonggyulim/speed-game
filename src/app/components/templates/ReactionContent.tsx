@@ -1,3 +1,4 @@
+import RelatedContent from "./RelatedContent";
 import Heading from "@atoms/Heading";
 import Text from "@atoms/Text";
 import ReactionTest from "@organisms/ReactionTest";
@@ -72,6 +73,8 @@ const ReactionContent: React.FC = () => {
                     </ul>
                 </div>
             </section>
+
+      <RelatedContent game="reaction" />
         </div>
     );
 };

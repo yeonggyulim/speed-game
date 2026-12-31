@@ -1,7 +1,8 @@
+import Link from "next/link";
 import Heading from "@atoms/Heading";
-import Button from "@atoms/Button";
 import Text from "@atoms/Text";
 import GameList from "@organisms/GameList";
+import { GUIDES } from "../../lib/site";
 
 const MainContent: React.FC = () => {
   return (
@@ -33,7 +34,7 @@ const MainContent: React.FC = () => {
             스피드 게임은 회원가입이나 앱 설치 없이 브라우저에서 바로 즐기는 무료 미니게임
             모음입니다. 반응 속도, 순간 판단력, 시간 감각, 기억력, 손가락 속도를 각각 다른
             방식으로 측정하며, 모든
-            게임은 한 판에 10~40초면 끝나 이동 중이나 잠깐 쉬는 시간에도 부담 없이 도전할 수
+            게임은 한 판에 10~45초면 끝나 이동 중이나 잠깐 쉬는 시간에도 부담 없이 도전할 수
             있습니다. 점수는 서버가 아닌 내 브라우저에만 저장되므로 개인정보 걱정 없이
             즐길 수 있고, 결과 화면에서 카카오톡이나 링크로 친구에게 공유할 수 있습니다.
           </Text>
@@ -398,6 +399,61 @@ const MainContent: React.FC = () => {
               </li>
               <li>같은 게임을 반복하면 기록이 쌓여 내 최고 기록과 바로 비교할 수 있습니다.</li>
             </ul>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-gray-950 border-t border-gray-800 py-12 text-center">
+        <div className="mx-auto max-w-2xl px-4">
+          <Heading level={2} className="text-2xl font-bold mb-3 text-center">
+            게임 가이드
+          </Heading>
+          <Text className="mb-8 text-sm leading-6 text-gray-400">
+            각 게임이 무엇을 재는지, 기록은 어떻게 만들어지는지, 점수를 올리려면 무엇을 바꿔야
+            하는지 정리한 글입니다.
+          </Text>
+          <ul className="space-y-3 text-left">
+            {GUIDES.map((guide) => (
+              <li key={guide.slug}>
+                <Link
+                  href={guide.path}
+                  className="block rounded-xl border border-gray-800 bg-gray-900/60 px-4 py-3 hover:border-blue-500 transition-colors"
+                >
+                  <span className="block text-xs font-semibold text-blue-400">
+                    {guide.category} · 읽는 시간 약 {guide.readingMinutes}분
+                  </span>
+                  <span className="mt-1 block text-sm font-semibold text-white">
+                    {guide.title}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-6 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm">
+            <Link
+              href="/guides"
+              className="text-blue-400 underline underline-offset-2 hover:text-blue-300"
+            >
+              가이드 전체 보기
+            </Link>
+            <Link
+              href="/faq"
+              className="text-blue-400 underline underline-offset-2 hover:text-blue-300"
+            >
+              자주 묻는 질문
+            </Link>
+            <Link
+              href="/about"
+              className="text-blue-400 underline underline-offset-2 hover:text-blue-300"
+            >
+              사이트 소개
+            </Link>
+            <Link
+              href="/contact"
+              className="text-blue-400 underline underline-offset-2 hover:text-blue-300"
+            >
+              문의하기
+            </Link>
           </div>
         </div>
       </section>

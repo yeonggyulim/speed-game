@@ -1,3 +1,4 @@
+import RelatedContent from "./RelatedContent";
 import Heading from "@atoms/Heading";
 import Text from "@atoms/Text";
 import SimonPatternGame from "@organisms/SimonPatternGame";
@@ -133,6 +134,8 @@ const SimonPatternContent: React.FC = () => {
           </ul>
         </div>
       </section>
+
+      <RelatedContent game="simon-pattern" />
     </div>
   );
 };

@@ -1,3 +1,4 @@
+import RelatedContent from "./RelatedContent";
 import Heading from "@atoms/Heading";
 import Text from "@atoms/Text";
 import StroopGame from "@organisms/StroopGame";
@@ -87,6 +88,8 @@ const StroopContent: React.FC = () => {
           </ul>
         </div>
       </section>
+
+      <RelatedContent game="stroop" />
     </div>
   );
 };

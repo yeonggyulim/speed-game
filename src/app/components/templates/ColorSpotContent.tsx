@@ -1,3 +1,4 @@
+import RelatedContent from "./RelatedContent";
 import Heading from "@atoms/Heading";
 import Text from "@atoms/Text";
 import ColorSpotGame from "@organisms/ColorSpotGame";
@@ -86,6 +87,8 @@ const ColorSpotContent: React.FC = () => {
           </ul>
         </div>
       </section>
+
+      <RelatedContent game="color-spot" />
     </div>
   );
 };

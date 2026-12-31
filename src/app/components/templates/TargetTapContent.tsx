@@ -1,3 +1,4 @@
+import RelatedContent from "./RelatedContent";
 import Heading from "@atoms/Heading";
 import Text from "@atoms/Text";
 import TargetTapGame from "@organisms/TargetTapGame";
@@ -106,6 +107,8 @@ const TargetTapContent: React.FC = () => {
           </ul>
         </div>
       </section>
+
+      <RelatedContent game="target-tap" />
     </div>
   );
 };

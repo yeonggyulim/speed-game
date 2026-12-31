@@ -1,3 +1,4 @@
+import RelatedContent from "./RelatedContent";
 import Heading from "@atoms/Heading";
 import Text from "@atoms/Text";
 import ArrowRushGame from "@organisms/ArrowRushGame";
@@ -114,6 +115,8 @@ const ArrowRushContent: React.FC = () => {
           </ul>
         </div>
       </section>
+
+      <RelatedContent game="arrow-rush" />
     </div>
   );
 };

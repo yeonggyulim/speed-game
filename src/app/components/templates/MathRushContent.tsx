@@ -1,3 +1,4 @@
+import RelatedContent from "./RelatedContent";
 import Heading from "@atoms/Heading";
 import Text from "@atoms/Text";
 import MathRushGame from "@organisms/MathRushGame";
@@ -139,6 +140,8 @@ const MathRushContent: React.FC = () => {
           </ul>
         </div>
       </section>
+
+      <RelatedContent game="math-rush" />
     </div>
   );
 };

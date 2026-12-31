@@ -1,3 +1,4 @@
+import RelatedContent from "./RelatedContent";
 import Heading from "@atoms/Heading";
 import Text from "@atoms/Text";
 import RhythmBeatGame from "@organisms/RhythmBeatGame";
@@ -138,6 +139,8 @@ const RhythmBeatContent: React.FC = () => {
           </ul>
         </div>
       </section>
+
+      <RelatedContent game="rhythm-beat" />
     </div>
   );
 };

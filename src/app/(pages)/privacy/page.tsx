@@ -5,7 +5,7 @@ import Text from "@atoms/Text";
 const SITE_URL = "https://speed-game-test.netlify.app";
 
 export const metadata: Metadata = {
-  title: "개인정보처리방침 | 스피드 게임",
+  title: "개인정보처리방침",
   description:
     "스피드 게임의 개인정보처리방침입니다. 수집하는 정보, 쿠키와 Google Analytics·Google AdSense·카카오 애드핏 사용, 맞춤형 광고 해제 방법을 안내합니다.",
   alternates: {
@@ -19,6 +19,21 @@ export const metadata: Metadata = {
     siteName: "스피드 게임",
     type: "website",
     locale: "ko_KR",
+    images: [
+      {
+        url: "/og-number-touch.jpg",
+        width: 800,
+        height: 800,
+        alt: "스피드 게임 개인정보처리방침",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "개인정보처리방침 | 스피드 게임",
+    description:
+      "스피드 게임이 수집하는 정보와 쿠키, 광고 서비스 이용, 맞춤형 광고 해제 방법을 안내합니다.",
+    images: ["/og-number-touch.jpg"],
   },
 };
 
@@ -331,7 +346,7 @@ export default function Privacy() {
             <div className="border-t border-gray-800 pt-6">
               <Text className="text-sm text-gray-400">
                 본 개인정보처리방침은 <strong className="text-gray-200">2026년 12월 5일</strong>
-                부터 시행합니다.
+                부터 시행합니다. (최종 확인 2026년 12월 31일)
               </Text>
             </div>
           </div>

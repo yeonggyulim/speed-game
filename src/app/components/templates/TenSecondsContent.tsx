@@ -1,3 +1,4 @@
+import RelatedContent from "./RelatedContent";
 import Heading from "@atoms/Heading";
 import Text from "@atoms/Text";
 import TenSecondsGame from "@organisms/TenSecondsGame";
@@ -82,6 +83,8 @@ const TenSecondsContent: React.FC = () => {
           </ul>
         </div>
       </section>
+
+      <RelatedContent game="ten-seconds" />
     </div>
   );
 };

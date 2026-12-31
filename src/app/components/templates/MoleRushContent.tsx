@@ -1,3 +1,4 @@
+import RelatedContent from "./RelatedContent";
 import Heading from "@atoms/Heading";
 import Text from "@atoms/Text";
 import MoleRushGame from "@organisms/MoleRushGame";
@@ -87,6 +88,8 @@ const MoleRushContent: React.FC = () => {
           </ul>
         </div>
       </section>
+
+      <RelatedContent game="mole-rush" />
     </div>
   );
 };

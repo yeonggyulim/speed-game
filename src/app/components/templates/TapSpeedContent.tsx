@@ -1,3 +1,4 @@
+import RelatedContent from "./RelatedContent";
 import Heading from "@atoms/Heading";
 import Text from "@atoms/Text";
 import TapSpeedGame from "@organisms/TapSpeedGame";
@@ -112,6 +113,8 @@ const TapSpeedContent: React.FC = () => {
           </ul>
         </div>
       </section>
+
+      <RelatedContent game="tap-speed" />
     </div>
   );
 };

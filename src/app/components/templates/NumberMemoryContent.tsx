@@ -1,3 +1,4 @@
+import RelatedContent from "./RelatedContent";
 import Heading from "@atoms/Heading";
 import Text from "@atoms/Text";
 import NumberMemoryGame from "@organisms/NumberMemoryGame";
@@ -91,6 +92,8 @@ const NumberMemoryContent: React.FC = () => {
           </ul>
         </div>
       </section>
+
+      <RelatedContent game="number-memory" />
     </div>
   );
 };

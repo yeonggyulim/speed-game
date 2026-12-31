@@ -1,3 +1,4 @@
+import RelatedContent from "./RelatedContent";
 import Heading from "@atoms/Heading";
 import Text from "@atoms/Text";
 import CardMatchGame from "@organisms/CardMatchGame";
@@ -122,6 +123,8 @@ const CardMatchContent: React.FC = () => {
           </ul>
         </div>
       </section>
+
+      <RelatedContent game="card-match" />
     </div>
   );
 };

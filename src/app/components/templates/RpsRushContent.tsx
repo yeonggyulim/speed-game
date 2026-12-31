@@ -1,3 +1,4 @@
+import RelatedContent from "./RelatedContent";
 import Heading from "@atoms/Heading";
 import Text from "@atoms/Text";
 import RpsRushGame from "@organisms/RpsRushGame";
@@ -111,6 +112,8 @@ const RpsRushContent: React.FC = () => {
           </ul>
         </div>
       </section>
+
+      <RelatedContent game="rps-rush" />
     </div>
   );
 };

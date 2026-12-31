@@ -1,3 +1,4 @@
+import RelatedContent from "./RelatedContent";
 import Heading from "@atoms/Heading";
 import Text from "@atoms/Text";
 import NumberTouchGame from "@organisms/NumberTouchGame";
@@ -79,6 +80,8 @@ const NumberTouchContent: React.FC = () => {
           </ul>
         </div>
       </section>
+
+      <RelatedContent game="number-touch" />
     </div>
   );
 };
