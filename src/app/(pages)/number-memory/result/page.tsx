@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import NumberMemoryResultContent from "@templates/NumberMemoryResultContent";
 
 export const metadata: Metadata = {
-  title: "순간 숫자 암기 결과 | 스피드 게임",
+  title: "순간 숫자 암기 결과",
   description: "순간 숫자 암기 기록과 등급을 확인하고 친구에게 공유해 보세요.",
   openGraph: {
     title: "순간 숫자 암기 결과",

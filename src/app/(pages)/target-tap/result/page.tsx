@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import TargetTapResultContent from "@templates/TargetTapResultContent";
 
 export const metadata: Metadata = {
-  title: "스피드 타겟 터치 결과 | 스피드 게임",
+  title: "스피드 타겟 터치 결과",
   description: "스피드 타겟 터치 점수와 등급을 확인하고 친구에게 공유해 보세요.",
   openGraph: {
     title: "스피드 타겟 터치 결과",

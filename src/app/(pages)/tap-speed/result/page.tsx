@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import TapSpeedResultContent from "@templates/TapSpeedResultContent";
 
 export const metadata: Metadata = {
-  title: "10초 광클 챌린지 결과 | 스피드 게임",
+  title: "10초 광클 챌린지 결과",
   description: "10초 광클 챌린지 터치 수와 등급을 확인하고 친구에게 공유해 보세요.",
   openGraph: {
     title: "10초 광클 챌린지 결과",

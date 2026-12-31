@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import CardMatchResultContent from "@templates/CardMatchResultContent";
 
 export const metadata: Metadata = {
-  title: "기억의 카드 짝맞추기 결과 | 스피드 게임",
+  title: "기억의 카드 짝맞추기 결과",
   description: "기억의 카드 짝맞추기 결과와 등급을 확인하고 친구에게 공유해 보세요.",
   openGraph: {
     title: "기억의 카드 짝맞추기 결과",

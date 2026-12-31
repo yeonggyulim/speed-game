@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import RhythmBeatResultContent from "@templates/RhythmBeatResultContent";
 
 export const metadata: Metadata = {
-  title: "리듬 박자 챌린지 결과 | 스피드 게임",
+  title: "리듬 박자 챌린지 결과",
   description: "리듬 박자 챌린지 점수와 판정, 등급을 확인하고 친구에게 공유해 보세요.",
   openGraph: {
     title: "리듬 박자 챌린지 결과",

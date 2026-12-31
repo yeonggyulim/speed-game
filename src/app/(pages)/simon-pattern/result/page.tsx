@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import SimonPatternResultContent from "@templates/SimonPatternResultContent";
 
 export const metadata: Metadata = {
-  title: "사이먼 패턴 기억 결과 | 스피드 게임",
+  title: "사이먼 패턴 기억 결과",
   description: "사이먼 패턴 기억 결과와 등급을 확인하고 친구에게 공유해 보세요.",
   openGraph: {
     title: "사이먼 패턴 기억 결과",

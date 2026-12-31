@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import MoleRushResultContent from "@templates/MoleRushResultContent";
 
 export const metadata: Metadata = {
-  title: "두더지 스피드 잡기 결과 | 스피드 게임",
+  title: "두더지 스피드 잡기 결과",
   description: "두더지 스피드 잡기 결과와 등급을 확인하고 친구에게 공유해 보세요.",
   openGraph: {
     title: "두더지 스피드 잡기 결과",

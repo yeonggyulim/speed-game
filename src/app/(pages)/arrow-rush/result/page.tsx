@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import ArrowRushResultContent from "@templates/ArrowRushResultContent";
 
 export const metadata: Metadata = {
-  title: "화살표 러시 결과 | 스피드 게임",
+  title: "화살표 러시 결과",
   description: "화살표 러시 결과와 등급을 확인하고 친구에게 공유해 보세요.",
   openGraph: {
     title: "화살표 러시 결과",

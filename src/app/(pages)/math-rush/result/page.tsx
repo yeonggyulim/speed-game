@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import MathRushResultContent from "@templates/MathRushResultContent";
 
 export const metadata: Metadata = {
-  title: "암산 연산 러시 결과 | 스피드 게임",
+  title: "암산 연산 러시 결과",
   description: "암산 연산 러시 결과와 등급을 확인하고 친구에게 공유해 보세요.",
   openGraph: {
     title: "암산 연산 러시 결과",
